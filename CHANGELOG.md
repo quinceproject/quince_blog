@@ -4,6 +4,16 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.10] - 2026-12-09
+
+### Changed
+
+- **Uploaded JPG and PNG images are saved as WebP.** A photo or a PNG export of a few
+  megabytes becomes a file over ten times smaller with the same dimensions and look.
+  The quality follows the shop's image settings (WebP quality), and PNG transparency
+  is kept. AVIF and WebP uploads stay as they are. A server without WebP support in GD
+  keeps the original format. Images uploaded before the update are not converted.
+
 ## [0.4.9] - 2026-12-09
 
 ### Fixed

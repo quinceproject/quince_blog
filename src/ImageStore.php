@@ -76,6 +76,16 @@ final class ImageStore
             return null;
         }
 
+        // JPG i PNG zapisujemy jako WebP. Zdjęcie z aparatu albo grafika
+        // wyeksportowana do PNG potrafi mieć kilka megabajtów, a WebP tych
+        // samych wymiarów waży kilkanaście razy mniej i wygląda tak samo.
+        // Jakość bierzemy z ustawień obrazów PrestaShopa (`PS_WEBP_QUALITY`),
+        // przezroczystość PNG zostaje. AVIF zostaje AVIF-em, bo jest jeszcze
+        // lżejszy. Serwer bez obsługi WebP w GD zapisuje format oryginału.
+        if (in_array($extension, ['jpg', 'png'], true) && function_exists('imagewebp')) {
+            $extension = 'webp';
+        }
+
         // Nazwa z niepowtarzalnym członem: przeglądarka trzyma poprzednie
         // zdjęcie w pamięci podręcznej i bez zmiany nazwy pokazywałaby je
         // po podmianie.
