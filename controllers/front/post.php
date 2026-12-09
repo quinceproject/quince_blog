@@ -86,6 +86,17 @@ class Quince_BlogPostModuleFrontController extends ModuleFrontController
         }
 
         if (!$post) {
+            // Slug z innego języka (przełącznik języka zostawia go w adresie):
+            // przekierowanie na ten sam wpis pod slugiem bieżącego języka.
+            $other = Repository::slugInLang('post', $slug, $idLang, $idShop);
+            if ($other !== null) {
+                $url = Seo::postUrl($other, $this->context);
+                if ($previewToken !== '') {
+                    $url .= '?preview=' . rawurlencode($previewToken);
+                }
+                Tools::redirect($url, __PS_BASE_URI__, null, ['HTTP/1.1 301 Moved Permanently']);
+            }
+
             $this->redirect404();
 
             return;
@@ -318,6 +329,8 @@ class Quince_BlogPostModuleFrontController extends ModuleFrontController
         // ręczne złożenie PageNotFoundController zostawia pusty kontener
         // Symfony i wywala "Call to a member function get() on null".
         parent::initContent();
-        $this->setTemplate('errors/not-found');
+        // `errors/404`, nie `errors/not-found`: ten drugi to sam środek strony
+        // bez `page.tpl`, więc wychodziła goła treść bez nagłówka i bez stylów.
+        $this->setTemplate('errors/404');
     }
 }

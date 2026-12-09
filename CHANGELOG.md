@@ -4,6 +4,19 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.9] - 2026-12-09
+
+### Fixed
+
+- **Switching the language on a post, category or tag page opens the right address.**
+  The language switcher kept the slug of the previous language (for example
+  `/en/blog/<Polish slug>`), which ended in a 404. A slug from another language now
+  redirects (301) to the same post, category or tag under the slug of the current
+  language, also with the draft preview link.
+- **The "not found" page of the blog has the shop's header, footer and styles.** A
+  missing post rendered only the bare message, and a missing category or tag switched
+  to a page without style sheets.
+
 ## [0.4.8] - 2026-12-09
 
 ### Fixed

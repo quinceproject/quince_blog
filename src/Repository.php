@@ -194,6 +194,41 @@ final class Repository
         return $post;
     }
 
+    /**
+     * Slug tego samego wpisu, kategorii albo tagu w języku `$idLang`, gdy
+     * podany slug należy do innego języka. Null, gdy slug jest nieznany albo
+     * już jest slugiem z tego języka.
+     *
+     * Przełącznik języka PrestaShopa przepisuje adres modułu z tymi samymi
+     * parametrami, więc z `/blog/<slug-pl>` robi `/en/blog/<slug-pl>`, czyli
+     * adres, którego nie ma. Kontroler przekierowuje wtedy na właściwy slug.
+     */
+    public static function slugInLang(string $type, string $slug, int $idLang, int $idShop): ?string
+    {
+        $tables = [
+            'post' => ['quince_blog_post_lang', 'id_post'],
+            'category' => ['quince_blog_category_lang', 'id_category'],
+            'tag' => ['quince_blog_tag_lang', 'id_tag'],
+        ];
+        if (!isset($tables[$type]) || $slug === '') {
+            return null;
+        }
+        [$table, $col] = $tables[$type];
+        $db = Db::getInstance();
+        $p = _DB_PREFIX_;
+        $id = (int) $db->getValue(
+            "SELECT `{$col}` FROM `{$p}{$table}` WHERE slug = '" . pSQL($slug) . "' AND id_shop = " . $idShop
+        );
+        if (!$id) {
+            return null;
+        }
+        $target = (string) $db->getValue(
+            "SELECT slug FROM `{$p}{$table}` WHERE `{$col}` = " . $id . ' AND id_lang = ' . $idLang . ' AND id_shop = ' . $idShop
+        );
+
+        return $target !== '' && $target !== $slug ? $target : null;
+    }
+
     public static function findPostBySlug(string $slug, int $idLang, int $idShop, bool $includeDrafts = false): ?array
     {
         $db = Db::getInstance();

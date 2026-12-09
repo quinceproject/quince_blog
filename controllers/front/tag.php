@@ -57,10 +57,20 @@ class Quince_BlogTagModuleFrontController extends ModuleFrontController
 
         $tag = $slug !== '' ? Repository::findTagBySlug($slug, $idLang, $idShop) : null;
         if (!$tag) {
+            // Slug z innego języka: ten sam zabieg co w `post.php`.
+            $other = Repository::slugInLang('tag', $slug, $idLang, $idShop);
+            if ($other !== null) {
+                Tools::redirect(Seo::tagUrl($other, $this->context), __PS_BASE_URI__, null, ['HTTP/1.1 301 Moved Permanently']);
+            }
+
+            // 404 w obrębie tego kontrolera, jak w `post.php`. Podmiana na
+            // PageNotFoundController wypisywała samą treść, bez nagłówka
+            // strony i bez arkuszy stylów.
             header('HTTP/1.1 404 Not Found');
-            $this->context->controller = new PageNotFoundController();
-            $this->context->controller->initContent();
-            exit;
+            parent::initContent();
+            $this->setTemplate('errors/404');
+
+            return;
         }
         $this->blogTag = $tag;
 

@@ -60,10 +60,20 @@ class Quince_BlogCategoryModuleFrontController extends ModuleFrontController
         // okruszków przed initContent()), więc nie pytamy drugi raz.
         $category = $this->blogCategory ?? ($slug !== '' ? Repository::findCategoryBySlug($slug, $idLang, $idShop) : null);
         if (!$category) {
+            // Slug z innego języka: ten sam zabieg co w `post.php`.
+            $other = Repository::slugInLang('category', $slug, $idLang, $idShop);
+            if ($other !== null) {
+                Tools::redirect(Seo::categoryUrl($other, $this->context), __PS_BASE_URI__, null, ['HTTP/1.1 301 Moved Permanently']);
+            }
+
+            // 404 w obrębie tego kontrolera, jak w `post.php`. Podmiana na
+            // PageNotFoundController wypisywała samą treść, bez nagłówka
+            // strony i bez arkuszy stylów.
             header('HTTP/1.1 404 Not Found');
-            $this->context->controller = new PageNotFoundController();
-            $this->context->controller->initContent();
-            exit;
+            parent::initContent();
+            $this->setTemplate('errors/404');
+
+            return;
         }
         $this->blogCategory = $category;
 
