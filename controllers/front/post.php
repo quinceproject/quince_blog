@@ -96,7 +96,11 @@ class Quince_BlogPostModuleFrontController extends ModuleFrontController
         $layoutSettings = new BlogLayoutSettings();
 
         $idPost = (int) $post['id_post'];
-        Repository::incrementViewCount($idPost);
+        // Podgląd szkicu nie jest odsłoną: autor, który sprawdza wpis przed
+        // publikacją, nabijał mu licznik, zanim zobaczył go pierwszy klient.
+        if (Repository::isPostLive($post)) {
+            Repository::incrementViewCount($idPost);
+        }
 
         $post['categories'] = Repository::getPostCategories($idPost, $idLang);
         foreach ($post['categories'] as &$c) {

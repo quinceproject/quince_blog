@@ -37,8 +37,8 @@
 
       <!-- Pojedynczy wpis (post.tpl). -->
       <trans-unit id="quince.blog.views">
-        <source>views</source>
-        <target>wyświetleń</target>
+        <source>Views: %count%</source>
+        <target>Wyświetlenia: %count%</target>
       </trans-unit>
       <trans-unit id="quince.blog.featured_products">
         <source>Featured products</source>

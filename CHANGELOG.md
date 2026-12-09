@@ -4,6 +4,20 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.8] - 2026-12-09
+
+### Fixed
+
+- **The view counter on a post reads "Views: 12"** instead of a number followed by a
+  noun. Translations have no plural forms, so the Polish version showed wrong forms
+  such as "1 wyświetleń".
+- **Opening a draft or scheduled post through the preview link no longer counts as a
+  view.** The author checking a post before publication added views before the first
+  customer saw it.
+
+The look of tables, links, quotes and images in post content comes with the Quince
+theme 0.1.73.
+
 ## [0.4.7] - 2026-11-16
 
 ### Changed

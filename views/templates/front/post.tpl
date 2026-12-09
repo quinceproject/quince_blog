@@ -45,7 +45,9 @@
           <a class="q-post__date q-post-single__meta-category" href="{$cat.url|escape:'html'}">{$cat.name|escape:'html'}</a>
         {/foreach}
         {if $blog_post.view_count}
-          <span class="q-post__date">{$blog_post.view_count} {l s='views' d='Modules.Quinceblog.Shop'}</span>
+          {* Etykieta przed liczbą, nie rzeczownik po niej: tłumaczenia nie znają
+             liczby mnogiej, a po polsku „1 wyświetleń" i „2 wyświetleń" są błędne. *}
+          <span class="q-post__date">{l s='Views: %count%' sprintf=['%count%' => $blog_post.view_count] d='Modules.Quinceblog.Shop'}</span>
         {/if}
       </div>
     </header>
