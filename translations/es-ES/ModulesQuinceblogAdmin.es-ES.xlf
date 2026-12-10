@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="es-ES" datatype="plaintext" original="ModulesQuinceblogAdmin">
+    <body>
+
+      <!-- Wspólne: przyciski i etykiety powtarzane na kilku ekranach. -->
+      <trans-unit id="quince.blog.save">
+        <source>Save</source>
+        <target>Guardar</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.post_other_shop">
+        <source>That post does not exist in this shop.</source>
+        <target>Esa entrada no existe en esta tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_other_shop">
+        <source>That category does not exist in this shop.</source>
+        <target>Esa categoría no existe en esta tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.tag_other_shop">
+        <source>That tag does not exist in this shop.</source>
+        <target>Esa etiqueta no existe en esta tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.save_changes">
+        <source>Save changes</source>
+        <target>Guardar cambios</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.preview">
+        <source>Preview</source>
+        <target>Vista previa</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.back_to_list">
+        <source>Back to list</source>
+        <target>Volver a la lista</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.name">
+        <source>Name</source>
+        <target>Nombre</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.title">
+        <source>Title</source>
+        <target>Título</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.published">
+        <source>Published</source>
+        <target>Publicada</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.draft">
+        <source>Draft</source>
+        <target>Borrador</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.scheduled">
+        <source>Scheduled</source>
+        <target>Programada</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category">
+        <source>Category</source>
+        <target>Categoría</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.categories">
+        <source>Categories</source>
+        <target>Categorías</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.tags">
+        <source>Tags</source>
+        <target>Etiquetas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.posts_count">
+        <source>Posts</source>
+        <target>Entradas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.yes">
+        <source>Yes</source>
+        <target>Sí</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no">
+        <source>No</source>
+        <target>No</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.none">
+        <source>None</source>
+        <target>Ninguna</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.selected">
+        <source>selected</source>
+        <target>seleccionadas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.columns">
+        <source>Columns</source>
+        <target>Columnas</target>
+      </trans-unit>
+
+      <!-- Lista wpisów (posts.html.twig). -->
+      <trans-unit id="quince.blog.posts_nav">
+        <source>Posts</source>
+        <target>Entradas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.new_post">
+        <source>New post</source>
+        <target>Nueva entrada</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.search_by_title">
+        <source>Search by title...</source>
+        <target>Buscar por título...</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.all_statuses">
+        <source>All statuses</source>
+        <target>Todos los estados</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.all_categories">
+        <source>All categories</source>
+        <target>Todas las categorías</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.filter">
+        <source>Filter</source>
+        <target>Filtrar</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.clear">
+        <source>Clear</source>
+        <target>Borrar</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.delete_selected">
+        <source>Delete selected</source>
+        <target>Eliminar seleccionadas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.set_as_draft">
+        <source>Set as draft</source>
+        <target>Pasar a borrador</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publish">
+        <source>Publish</source>
+        <target>Publicar</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.select_all_rows">
+        <source>Select all rows on this page</source>
+        <target>Seleccionar todas las filas de esta página</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.views_col">
+        <source>Views</source>
+        <target>Visualizaciones</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_post_matches">
+        <source>No post matches the filter.</source>
+        <target>Ninguna entrada coincide con el filtro.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_post_yet">
+        <source>No post yet. The first one appears here once you write it.</source>
+        <target>Todavía no hay entradas. La primera aparecerá aquí cuando la escriba.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_post_confirm">
+        <source>Remove this post?</source>
+        <target>¿Quitar esta entrada?</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.pagination_info">
+        <source>Page %page% of %pages%, %total% posts</source>
+        <target>Página %page% de %pages%, entradas: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.paren_open">
+        <source>(</source>
+        <target>(</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.untitled">
+        <source>untitled</source>
+        <target>sin título</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.paren_close">
+        <source>)</source>
+        <target>)</target>
+      </trans-unit>
+
+      <!-- Edycja wpisu (post-edit.html.twig). -->
+      <trans-unit id="quince.blog.content">
+        <source>Content</source>
+        <target>Contenido</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.slug">
+        <source>Slug</source>
+        <target>Slug</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.left_empty_from_title">
+        <source>Left empty, built from the title.</source>
+        <target>Si se deja vacío, se genera a partir del título.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.left_empty_from_name">
+        <source>Left empty, built from the name.</source>
+        <target>Si se deja vacío, se genera a partir del nombre.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.excerpt">
+        <source>Excerpt</source>
+        <target>Extracto</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_on_teasers">
+        <source>Shown on teasers and listing pages.</source>
+        <target>Se muestra en los avances y en las páginas de listado.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.faq_card">
+        <source>FAQ</source>
+        <target>FAQ</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.add_question">
+        <source>Add question</source>
+        <target>Añadir pregunta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_questions_yet">
+        <source>No questions yet.</source>
+        <target>Todavía no hay preguntas.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.question">
+        <source>Question</source>
+        <target>Pregunta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.answer">
+        <source>Answer</source>
+        <target>Respuesta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_as_accordion">
+        <source>Shown as an accordion under the post.</source>
+        <target>Se muestra como acordeón debajo de la entrada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.section_heading">
+        <source>Section heading</source>
+        <target>Título de la sección</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.faq_placeholder">
+        <source>Frequently Asked Questions</source>
+        <target>Preguntas frecuentes</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo">
+        <source>SEO</source>
+        <target>SEO</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.meta_title">
+        <source>Meta title</source>
+        <target>Meta título</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.meta_description">
+        <source>Meta description</source>
+        <target>Meta descripción</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.robots">
+        <source>Robots</source>
+        <target>Robots</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publishing">
+        <source>Publishing</source>
+        <target>Publicación</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publish_date">
+        <source>Publish date</source>
+        <target>Fecha de publicación</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_image">
+        <source>Featured image</source>
+        <target>Imagen destacada</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_image_yet">
+        <source>No image yet</source>
+        <target>Todavía no hay imagen</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.image_formats">
+        <source>JPG, PNG, WEBP or AVIF, up to 5 MB.</source>
+        <target>JPG, PNG, WEBP o AVIF, hasta 5 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.choose_image">
+        <source>Choose an image</source>
+        <target>Elegir una imagen</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.caption">
+        <source>Caption</source>
+        <target>Pie de foto</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_under_photo">
+        <source>Shown under the photo</source>
+        <target>Se muestra debajo de la foto</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_category_exists">
+        <source>No category exists yet.</source>
+        <target>Todavía no existe ninguna categoría.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_tag_exists">
+        <source>No tag exists yet.</source>
+        <target>Todavía no existe ninguna etiqueta.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_products_admin">
+        <source>Featured products</source>
+        <target>Productos destacados</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.product_ids_hint">
+        <source>Product IDs, picked from the catalogue.</source>
+        <target>ID de productos, elegidos del catálogo.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.product_id">
+        <source>Product ID</source>
+        <target>ID del producto</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.lookup_product_id">
+        <source>Look up the product ID on the products list, then type it here.</source>
+        <target>Busque el ID del producto en la lista de productos y escríbalo aquí.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.max_zero_hint">
+        <source>0 shows every product picked above, with no limit.</source>
+        <target>0 muestra todos los productos elegidos arriba, sin límite.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.maximum_shown">
+        <source>Maximum shown</source>
+        <target>Máximo mostrado</target>
+      </trans-unit>
+
+      <!-- Kategorie (categories.html.twig, category-edit.html.twig). -->
+      <trans-unit id="quince.blog.new_category">
+        <source>New category</source>
+        <target>Nueva categoría</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_category_yet">
+        <source>No category yet.</source>
+        <target>Todavía no hay categorías.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.active_col">
+        <source>Active</source>
+        <target>Activa</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.visible_in_shop">
+        <source>Visible in the shop</source>
+        <target>Visible en la tienda</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.parent_category">
+        <source>Parent category</source>
+        <target>Categoría superior</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.top_level">
+        <source>(top level)</source>
+        <target>(nivel superior)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.colour_optional">
+        <source>Colour (optional)</source>
+        <target>Color (opcional)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_category_confirm">
+        <source>Remove this category?</source>
+        <target>¿Quitar esta categoría?</target>
+      </trans-unit>
+
+      <!-- Tagi (tags.html.twig). -->
+      <trans-unit id="quince.blog.new_tag">
+        <source>New tag</source>
+        <target>Nueva etiqueta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.edit_tag">
+        <source>Edit tag</source>
+        <target>Editar etiqueta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_tag_yet">
+        <source>No tag yet.</source>
+        <target>Todavía no hay etiquetas.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_tag_confirm">
+        <source>Remove this tag?</source>
+        <target>¿Quitar esta etiqueta?</target>
+      </trans-unit>
+
+      <!-- Zajawki / miejsca osadzenia (teasers.html.twig, teaser-edit.html.twig). -->
+      <trans-unit id="quince.blog.add_placement">
+        <source>Add placement</source>
+        <target>Añadir ubicación</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_placements_yet">
+        <source>No placements yet. Add one and insert its hook anywhere in the theme.</source>
+        <target>Todavía no hay ubicaciones. Añada una e inserte su hook en cualquier lugar del tema.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.placement_hook_hint">
+        <source>Each placement below gets its own hook, no parameters. Insert it anywhere in the theme, for example as a "Module block" on the homepage.</source>
+        <target>Cada ubicación de abajo tiene su propio hook, sin parámetros. Insértelo en cualquier lugar del tema, por ejemplo como "Bloque de módulo" en la página de inicio.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.key">
+        <source>Key</source>
+        <target>Clave</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.hook_colon">
+        <source>Hook:</source>
+        <target>Hook:</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.enabled">
+        <source>Enabled</source>
+        <target>Activada</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_placement_confirm">
+        <source>Remove this placement?</source>
+        <target>¿Quitar esta ubicación?</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout">
+        <source>Layout</source>
+        <target>Diseño</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_featured">
+        <source>Featured post + list</source>
+        <target>Entrada destacada + lista</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_grid">
+        <source>Equal row of tiles</source>
+        <target>Fila de mosaicos iguales</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_rail">
+        <source>Compact strip</source>
+        <target>Franja compacta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_layout_hint">
+        <source>The featured layout always shows four posts.</source>
+        <target>El diseño destacado siempre muestra cuatro entradas.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_filter_optional">
+        <source>Category filter (optional)</source>
+        <target>Filtro de categoría (opcional)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.from_the_blog">
+        <source>From the blog</source>
+        <target>Del blog</target>
+      </trans-unit>
+
+      <!-- Ustawienia bloga (settings.html.twig). -->
+      <trans-unit id="quince.blog.post_page_width">
+        <source>Post page width</source>
+        <target>Ancho de la página de entrada</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.columns_intro">
+        <source>The shop is currently set to %columns% columns (Design → Appearance). Pick how many of those columns the post text and the post cover each take up.</source>
+        <target>La tienda está configurada actualmente con %columns% columnas (Diseño → Apariencia). Elija cuántas de esas columnas ocupan el texto y la portada de la entrada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.text_width_columns">
+        <source>Text width (columns)</source>
+        <target>Ancho del texto (columnas)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.text_width_hint">
+        <source>Title, body text, FAQ, related posts.</source>
+        <target>Título, texto, preguntas frecuentes, entradas relacionadas.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cover_width_columns">
+        <source>Cover image width (columns)</source>
+        <target>Ancho de la imagen de portada (columnas)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cover_width_hint">
+        <source>Set it to %columns% for the full page width.</source>
+        <target>Indique %columns% para ocupar todo el ancho de la página.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_posts">
+        <source>Related posts</source>
+        <target>Entradas relacionadas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_count_label">
+        <source>How many to show under the post</source>
+        <target>Cuántas mostrar debajo de la entrada</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_count_hint">
+        <source>The teasers always stretch to fill the full text width, no matter the number.</source>
+        <target>Los avances siempre se estiran hasta ocupar todo el ancho del texto, sea cual sea su número.</target>
+      </trans-unit>
+
+      <!-- Komunikaty kontrolerów (PostsController, CategoriesController, TagsController, TeasersController, SettingsController). -->
+      <trans-unit id="quince.blog.flash_post_not_found">
+        <source>That post does not exist in this shop.</source>
+        <target>Esa entrada no existe en esta tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_saved">
+        <source>Post saved.</source>
+        <target>Entrada guardada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_removed">
+        <source>Post removed.</source>
+        <target>Entrada eliminada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_not_removed">
+        <source>Could not remove that post.</source>
+        <target>No se ha podido eliminar esa entrada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_no_post_selected">
+        <source>No post selected.</source>
+        <target>No se ha seleccionado ninguna entrada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_posts_removed">
+        <source>%count% post(s) removed.</source>
+        <target>Entradas eliminadas: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_posts_updated">
+        <source>%count% post(s) updated.</source>
+        <target>Entradas actualizadas: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_not_found">
+        <source>That category does not exist in this shop.</source>
+        <target>Esa categoría no existe en esta tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_saved">
+        <source>Category saved.</source>
+        <target>Categoría guardada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_removed">
+        <source>Category removed.</source>
+        <target>Categoría eliminada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_not_removed">
+        <source>Could not remove that category.</source>
+        <target>No se ha podido eliminar esa categoría.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_saved">
+        <source>Tag saved.</source>
+        <target>Etiqueta guardada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_removed">
+        <source>Tag removed.</source>
+        <target>Etiqueta eliminada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_not_removed">
+        <source>Could not remove that tag.</source>
+        <target>No se ha podido eliminar esa etiqueta.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_not_found">
+        <source>That placement does not exist.</source>
+        <target>Esa ubicación no existe.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_saved">
+        <source>Placement saved.</source>
+        <target>Ubicación guardada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_removed">
+        <source>Placement removed.</source>
+        <target>Ubicación eliminada.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_settings_saved">
+        <source>Settings saved.</source>
+        <target>Ajustes guardados.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.module_name">
+        <source>Quince Blog</source>
+        <target>Quince Blog</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.module_description">
+        <source>Multilingual, multistore blog: posts, categories, tags, teasers to embed anywhere.</source>
+        <target>Blog multiidioma y multitienda: entradas, categorías, etiquetas y avances para insertar en cualquier lugar.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.uninstall_confirm">
+        <source>Uninstall the module? All blog data will be removed.</source>
+        <target>¿Desinstalar el módulo? Se eliminarán todos los datos del blog.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.description">
+        <source>Description</source>
+        <target>Descripción</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.use_this_colour">
+        <source>Use this colour</source>
+        <target>Usar este color</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_colour_hint">
+        <source>Shown as the category badge on post teasers. Leave unchecked to use the shop brand colour.</source>
+        <target>Se muestra como etiqueta de categoría en los avances de las entradas. Déjelo sin marcar para usar el color de marca de la tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.total_posts">
+        <source>%total% posts</source>
+        <target>Entradas: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cancel">
+        <source>Cancel</source>
+        <target>Cancelar</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.heading">
+        <source>Heading</source>
+        <target>Encabezado</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Token de seguridad no válido. Inténtelo de nuevo.</target>
+      </trans-unit>
+
+      <!-- Ustawienia: blog w wynikach wyszukiwania. -->
+      <trans-unit id="quince.blog.seo.card">
+        <source>Blog in search results</source>
+        <target>El blog en los resultados de búsqueda</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.own_fields">
+        <source>Categories and posts have their own SEO fields, on their edit screens.</source>
+        <target>Las categorías y las entradas tienen sus propios campos SEO, en sus pantallas de edición.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_title">
+        <source>Blog home page title</source>
+        <target>Título de la página de inicio del blog</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_title_hint">
+        <source>The page with all posts. Shown in the browser tab and in search results. Left empty: “Blog”. The RSS feed uses the same title.</source>
+        <target>La página con todas las entradas. Se muestra en la pestaña del navegador y en los resultados de búsqueda. Si se deja vacío: “Blog”. El feed RSS usa el mismo título.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_description">
+        <source>Blog home page description</source>
+        <target>Descripción de la página de inicio del blog</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.cat_title_hint">
+        <source>Left empty: the category name.</source>
+        <target>Si se deja vacío: el nombre de la categoría.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.cat_desc_hint">
+        <source>Left empty: the beginning of the description.</source>
+        <target>Si se deja vacío: el comienzo de la descripción.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_description_hint">
+        <source>Shown under the title in search results. Left empty: no description.</source>
+        <target>Se muestra debajo del título en los resultados de búsqueda. Si se deja vacío: sin descripción.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.tag_title">
+        <source>Tag page title</source>
+        <target>Título de la página de etiqueta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.tag_title_hint">
+        <source>%tag% is replaced by the tag name. Left empty: “#tag name”.</source>
+        <target>%tag% se sustituye por el nombre de la etiqueta. Si se deja vacío: “#nombre de la etiqueta”.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

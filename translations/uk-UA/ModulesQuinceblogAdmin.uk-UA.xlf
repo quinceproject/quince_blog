@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuinceblogAdmin">
+    <body>
+
+      <!-- Wspólne: przyciski i etykiety powtarzane na kilku ekranach. -->
+      <trans-unit id="quince.blog.save">
+        <source>Save</source>
+        <target>Зберегти</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.post_other_shop">
+        <source>That post does not exist in this shop.</source>
+        <target>Цього запису немає в цьому магазині.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_other_shop">
+        <source>That category does not exist in this shop.</source>
+        <target>Цієї категорії немає в цьому магазині.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.tag_other_shop">
+        <source>That tag does not exist in this shop.</source>
+        <target>Цього тегу немає в цьому магазині.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.save_changes">
+        <source>Save changes</source>
+        <target>Зберегти зміни</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.preview">
+        <source>Preview</source>
+        <target>Попередній перегляд</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.back_to_list">
+        <source>Back to list</source>
+        <target>Повернутися до списку</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.name">
+        <source>Name</source>
+        <target>Назва</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.title">
+        <source>Title</source>
+        <target>Заголовок</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.published">
+        <source>Published</source>
+        <target>Опубліковано</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.draft">
+        <source>Draft</source>
+        <target>Чернетка</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.scheduled">
+        <source>Scheduled</source>
+        <target>Заплановано</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category">
+        <source>Category</source>
+        <target>Категорія</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.categories">
+        <source>Categories</source>
+        <target>Категорії</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.tags">
+        <source>Tags</source>
+        <target>Теги</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.posts_count">
+        <source>Posts</source>
+        <target>Записи</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.yes">
+        <source>Yes</source>
+        <target>Так</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no">
+        <source>No</source>
+        <target>Ні</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.none">
+        <source>None</source>
+        <target>Немає</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.selected">
+        <source>selected</source>
+        <target>вибрано</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.columns">
+        <source>Columns</source>
+        <target>Стовпці</target>
+      </trans-unit>
+
+      <!-- Lista wpisów (posts.html.twig). -->
+      <trans-unit id="quince.blog.posts_nav">
+        <source>Posts</source>
+        <target>Записи</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.new_post">
+        <source>New post</source>
+        <target>Новий запис</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.search_by_title">
+        <source>Search by title...</source>
+        <target>Пошук за заголовком...</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.all_statuses">
+        <source>All statuses</source>
+        <target>Усі статуси</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.all_categories">
+        <source>All categories</source>
+        <target>Усі категорії</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.filter">
+        <source>Filter</source>
+        <target>Фільтрувати</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.clear">
+        <source>Clear</source>
+        <target>Очистити</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.delete_selected">
+        <source>Delete selected</source>
+        <target>Видалити вибрані</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.set_as_draft">
+        <source>Set as draft</source>
+        <target>Позначити як чернетку</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publish">
+        <source>Publish</source>
+        <target>Опублікувати</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.select_all_rows">
+        <source>Select all rows on this page</source>
+        <target>Вибрати всі рядки на цій сторінці</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.views_col">
+        <source>Views</source>
+        <target>Перегляди</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_post_matches">
+        <source>No post matches the filter.</source>
+        <target>Жоден запис не відповідає фільтру.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_post_yet">
+        <source>No post yet. The first one appears here once you write it.</source>
+        <target>Ще немає жодного запису. Перший з'явиться тут, щойно ви його напишете.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_post_confirm">
+        <source>Remove this post?</source>
+        <target>Видалити цей запис?</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.pagination_info">
+        <source>Page %page% of %pages%, %total% posts</source>
+        <target>Сторінка %page% з %pages%, записів: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.paren_open">
+        <source>(</source>
+        <target>(</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.untitled">
+        <source>untitled</source>
+        <target>без заголовка</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.paren_close">
+        <source>)</source>
+        <target>)</target>
+      </trans-unit>
+
+      <!-- Edycja wpisu (post-edit.html.twig). -->
+      <trans-unit id="quince.blog.content">
+        <source>Content</source>
+        <target>Вміст</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.slug">
+        <source>Slug</source>
+        <target>Slug</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.left_empty_from_title">
+        <source>Left empty, built from the title.</source>
+        <target>Якщо залишити порожнім, створюється із заголовка.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.left_empty_from_name">
+        <source>Left empty, built from the name.</source>
+        <target>Якщо залишити порожнім, створюється з назви.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.excerpt">
+        <source>Excerpt</source>
+        <target>Анонс</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_on_teasers">
+        <source>Shown on teasers and listing pages.</source>
+        <target>Показується в анонсах і на сторінках списку.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.faq_card">
+        <source>FAQ</source>
+        <target>FAQ</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.add_question">
+        <source>Add question</source>
+        <target>Додати запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_questions_yet">
+        <source>No questions yet.</source>
+        <target>Поки що немає жодного запитання.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.question">
+        <source>Question</source>
+        <target>Запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.answer">
+        <source>Answer</source>
+        <target>Відповідь</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_as_accordion">
+        <source>Shown as an accordion under the post.</source>
+        <target>Показується як акордеон під записом.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.section_heading">
+        <source>Section heading</source>
+        <target>Заголовок розділу</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.faq_placeholder">
+        <source>Frequently Asked Questions</source>
+        <target>Поширені запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo">
+        <source>SEO</source>
+        <target>SEO</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.meta_title">
+        <source>Meta title</source>
+        <target>Мета-заголовок</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.meta_description">
+        <source>Meta description</source>
+        <target>Мета-опис</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.robots">
+        <source>Robots</source>
+        <target>Robots</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publishing">
+        <source>Publishing</source>
+        <target>Публікація</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publish_date">
+        <source>Publish date</source>
+        <target>Дата публікації</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_image">
+        <source>Featured image</source>
+        <target>Головне зображення</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_image_yet">
+        <source>No image yet</source>
+        <target>Ще немає зображення</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.image_formats">
+        <source>JPG, PNG, WEBP or AVIF, up to 5 MB.</source>
+        <target>JPG, PNG, WEBP або AVIF, до 5 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.choose_image">
+        <source>Choose an image</source>
+        <target>Вибрати зображення</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.caption">
+        <source>Caption</source>
+        <target>Підпис</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_under_photo">
+        <source>Shown under the photo</source>
+        <target>Показується під зображенням</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_category_exists">
+        <source>No category exists yet.</source>
+        <target>Ще немає жодної категорії.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_tag_exists">
+        <source>No tag exists yet.</source>
+        <target>Ще немає жодного тегу.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_products_admin">
+        <source>Featured products</source>
+        <target>Рекомендовані товари</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.product_ids_hint">
+        <source>Product IDs, picked from the catalogue.</source>
+        <target>ID товарів, вибрані з каталогу.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.product_id">
+        <source>Product ID</source>
+        <target>ID товару</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.lookup_product_id">
+        <source>Look up the product ID on the products list, then type it here.</source>
+        <target>Знайдіть ID товару в списку товарів, а потім введіть його тут.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.max_zero_hint">
+        <source>0 shows every product picked above, with no limit.</source>
+        <target>0 показує всі вибрані вище товари, без обмеження.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.maximum_shown">
+        <source>Maximum shown</source>
+        <target>Максимум показаних</target>
+      </trans-unit>
+
+      <!-- Kategorie (categories.html.twig, category-edit.html.twig). -->
+      <trans-unit id="quince.blog.new_category">
+        <source>New category</source>
+        <target>Нова категорія</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_category_yet">
+        <source>No category yet.</source>
+        <target>Ще немає жодної категорії.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.active_col">
+        <source>Active</source>
+        <target>Активна</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.visible_in_shop">
+        <source>Visible in the shop</source>
+        <target>Видима в магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.parent_category">
+        <source>Parent category</source>
+        <target>Батьківська категорія</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.top_level">
+        <source>(top level)</source>
+        <target>(верхній рівень)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.colour_optional">
+        <source>Colour (optional)</source>
+        <target>Колір (необов'язково)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_category_confirm">
+        <source>Remove this category?</source>
+        <target>Видалити цю категорію?</target>
+      </trans-unit>
+
+      <!-- Tagi (tags.html.twig). -->
+      <trans-unit id="quince.blog.new_tag">
+        <source>New tag</source>
+        <target>Новий тег</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.edit_tag">
+        <source>Edit tag</source>
+        <target>Редагувати тег</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_tag_yet">
+        <source>No tag yet.</source>
+        <target>Ще немає жодного тегу.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_tag_confirm">
+        <source>Remove this tag?</source>
+        <target>Видалити цей тег?</target>
+      </trans-unit>
+
+      <!-- Zajawki / miejsca osadzenia (teasers.html.twig, teaser-edit.html.twig). -->
+      <trans-unit id="quince.blog.add_placement">
+        <source>Add placement</source>
+        <target>Додати місце розміщення</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_placements_yet">
+        <source>No placements yet. Add one and insert its hook anywhere in the theme.</source>
+        <target>Ще немає жодного місця розміщення. Додайте його і вставте його хук будь-де в темі.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.placement_hook_hint">
+        <source>Each placement below gets its own hook, no parameters. Insert it anywhere in the theme, for example as a "Module block" on the homepage.</source>
+        <target>Кожне місце розміщення нижче отримує власний хук, без параметрів. Вставте його будь-де в темі, наприклад як «Блок модуля» на головній сторінці.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.key">
+        <source>Key</source>
+        <target>Ключ</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.hook_colon">
+        <source>Hook:</source>
+        <target>Hook:</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.enabled">
+        <source>Enabled</source>
+        <target>Увімкнено</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_placement_confirm">
+        <source>Remove this placement?</source>
+        <target>Видалити це місце розміщення?</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout">
+        <source>Layout</source>
+        <target>Макет</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_featured">
+        <source>Featured post + list</source>
+        <target>Виділений запис + список</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_grid">
+        <source>Equal row of tiles</source>
+        <target>Рівний ряд плиток</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_rail">
+        <source>Compact strip</source>
+        <target>Компактна смуга</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_layout_hint">
+        <source>The featured layout always shows four posts.</source>
+        <target>Макет із виділеним записом завжди показує чотири записи.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_filter_optional">
+        <source>Category filter (optional)</source>
+        <target>Фільтр категорії (необов'язково)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.from_the_blog">
+        <source>From the blog</source>
+        <target>З блогу</target>
+      </trans-unit>
+
+      <!-- Ustawienia bloga (settings.html.twig). -->
+      <trans-unit id="quince.blog.post_page_width">
+        <source>Post page width</source>
+        <target>Ширина сторінки запису</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.columns_intro">
+        <source>The shop is currently set to %columns% columns (Design → Appearance). Pick how many of those columns the post text and the post cover each take up.</source>
+        <target>Зараз у магазині встановлено стовпців: %columns% (Дизайн → Зовнішній вигляд). Виберіть, скільки з цих стовпців займає текст запису, а скільки — обкладинка.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.text_width_columns">
+        <source>Text width (columns)</source>
+        <target>Ширина тексту (стовпці)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.text_width_hint">
+        <source>Title, body text, FAQ, related posts.</source>
+        <target>Заголовок, текст, FAQ, пов'язані записи.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cover_width_columns">
+        <source>Cover image width (columns)</source>
+        <target>Ширина обкладинки (стовпці)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cover_width_hint">
+        <source>Set it to %columns% for the full page width.</source>
+        <target>Встановіть %columns%, щоб зайняти всю ширину сторінки.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_posts">
+        <source>Related posts</source>
+        <target>Пов'язані записи</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_count_label">
+        <source>How many to show under the post</source>
+        <target>Скільки показувати під записом</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_count_hint">
+        <source>The teasers always stretch to fill the full text width, no matter the number.</source>
+        <target>Анонси завжди розтягуються на всю ширину тексту, незалежно від кількості.</target>
+      </trans-unit>
+
+      <!-- Komunikaty kontrolerów (PostsController, CategoriesController, TagsController, TeasersController, SettingsController). -->
+      <trans-unit id="quince.blog.flash_post_not_found">
+        <source>That post does not exist in this shop.</source>
+        <target>Цього запису немає в цьому магазині.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_saved">
+        <source>Post saved.</source>
+        <target>Запис збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_removed">
+        <source>Post removed.</source>
+        <target>Запис видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_not_removed">
+        <source>Could not remove that post.</source>
+        <target>Не вдалося видалити цей запис.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_no_post_selected">
+        <source>No post selected.</source>
+        <target>Не вибрано жодного запису.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_posts_removed">
+        <source>%count% post(s) removed.</source>
+        <target>Видалено записів: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_posts_updated">
+        <source>%count% post(s) updated.</source>
+        <target>Оновлено записів: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_not_found">
+        <source>That category does not exist in this shop.</source>
+        <target>Цієї категорії немає в цьому магазині.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_saved">
+        <source>Category saved.</source>
+        <target>Категорію збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_removed">
+        <source>Category removed.</source>
+        <target>Категорію видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_not_removed">
+        <source>Could not remove that category.</source>
+        <target>Не вдалося видалити цю категорію.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_saved">
+        <source>Tag saved.</source>
+        <target>Тег збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_removed">
+        <source>Tag removed.</source>
+        <target>Тег видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_not_removed">
+        <source>Could not remove that tag.</source>
+        <target>Не вдалося видалити цей тег.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_not_found">
+        <source>That placement does not exist.</source>
+        <target>Такого місця розміщення немає.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_saved">
+        <source>Placement saved.</source>
+        <target>Місце розміщення збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_removed">
+        <source>Placement removed.</source>
+        <target>Місце розміщення видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_settings_saved">
+        <source>Settings saved.</source>
+        <target>Налаштування збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.module_name">
+        <source>Quince Blog</source>
+        <target>Quince Blog</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.module_description">
+        <source>Multilingual, multistore blog: posts, categories, tags, teasers to embed anywhere.</source>
+        <target>Багатомовний блог для кількох магазинів: записи, категорії, теги та анонси для вбудовування будь-де.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.uninstall_confirm">
+        <source>Uninstall the module? All blog data will be removed.</source>
+        <target>Видалити модуль? Усі дані блогу буде видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.description">
+        <source>Description</source>
+        <target>Опис</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.use_this_colour">
+        <source>Use this colour</source>
+        <target>Використати цей колір</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_colour_hint">
+        <source>Shown as the category badge on post teasers. Leave unchecked to use the shop brand colour.</source>
+        <target>Показується як мітка категорії на анонсах записів. Залиште без позначки, щоб використати фірмовий колір магазину.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.total_posts">
+        <source>%total% posts</source>
+        <target>Записів: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cancel">
+        <source>Cancel</source>
+        <target>Скасувати</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.heading">
+        <source>Heading</source>
+        <target>Заголовок</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Недійсний токен безпеки, спробуйте ще раз.</target>
+      </trans-unit>
+
+      <!-- Ustawienia: blog w wynikach wyszukiwania. -->
+      <trans-unit id="quince.blog.seo.card">
+        <source>Blog in search results</source>
+        <target>Блог у результатах пошуку</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.own_fields">
+        <source>Categories and posts have their own SEO fields, on their edit screens.</source>
+        <target>Категорії та записи мають власні поля SEO на своїх екранах редагування.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_title">
+        <source>Blog home page title</source>
+        <target>Заголовок головної сторінки блогу</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_title_hint">
+        <source>The page with all posts. Shown in the browser tab and in search results. Left empty: “Blog”. The RSS feed uses the same title.</source>
+        <target>Сторінка з усіма записами. Заголовок видно на вкладці браузера і в результатах пошуку. Порожнє поле: «Blog». RSS-канал має такий самий заголовок.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_description">
+        <source>Blog home page description</source>
+        <target>Опис головної сторінки блогу</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.cat_title_hint">
+        <source>Left empty: the category name.</source>
+        <target>Порожнє поле: назва категорії.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.cat_desc_hint">
+        <source>Left empty: the beginning of the description.</source>
+        <target>Порожнє поле: початок опису.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_description_hint">
+        <source>Shown under the title in search results. Left empty: no description.</source>
+        <target>Показується під заголовком у результатах пошуку. Порожнє поле: без опису.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.tag_title">
+        <source>Tag page title</source>
+        <target>Заголовок сторінки тегу</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.tag_title_hint">
+        <source>%tag% is replaced by the tag name. Left empty: “#tag name”.</source>
+        <target>%tag% замінюється назвою тегу. Порожнє поле: «#назва тегу».</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
