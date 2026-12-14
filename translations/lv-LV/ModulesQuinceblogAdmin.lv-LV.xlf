@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuinceblogAdmin">
+    <body>
+
+      <!-- Wspólne: przyciski i etykiety powtarzane na kilku ekranach. -->
+      <trans-unit id="quince.blog.save">
+        <source>Save</source>
+        <target>Saglabāt</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.post_other_shop">
+        <source>That post does not exist in this shop.</source>
+        <target>Šāds ieraksts šajā veikalā nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_other_shop">
+        <source>That category does not exist in this shop.</source>
+        <target>Šāda kategorija šajā veikalā nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.tag_other_shop">
+        <source>That tag does not exist in this shop.</source>
+        <target>Šāds tags šajā veikalā nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.save_changes">
+        <source>Save changes</source>
+        <target>Saglabāt izmaiņas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.preview">
+        <source>Preview</source>
+        <target>Priekšskatījums</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.back_to_list">
+        <source>Back to list</source>
+        <target>Atpakaļ uz sarakstu</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.name">
+        <source>Name</source>
+        <target>Nosaukums</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.title">
+        <source>Title</source>
+        <target>Virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.published">
+        <source>Published</source>
+        <target>Publicēts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.draft">
+        <source>Draft</source>
+        <target>Melnraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.scheduled">
+        <source>Scheduled</source>
+        <target>Ieplānots</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category">
+        <source>Category</source>
+        <target>Kategorija</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.categories">
+        <source>Categories</source>
+        <target>Kategorijas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.tags">
+        <source>Tags</source>
+        <target>Tagi</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.posts_count">
+        <source>Posts</source>
+        <target>Ieraksti</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.yes">
+        <source>Yes</source>
+        <target>Jā</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no">
+        <source>No</source>
+        <target>Nē</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.none">
+        <source>None</source>
+        <target>Nav</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.selected">
+        <source>selected</source>
+        <target>atlasīti</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.columns">
+        <source>Columns</source>
+        <target>Kolonnas</target>
+      </trans-unit>
+
+      <!-- Lista wpisów (posts.html.twig). -->
+      <trans-unit id="quince.blog.posts_nav">
+        <source>Posts</source>
+        <target>Ieraksti</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.new_post">
+        <source>New post</source>
+        <target>Jauns ieraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.search_by_title">
+        <source>Search by title...</source>
+        <target>Meklēt pēc virsraksta...</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.all_statuses">
+        <source>All statuses</source>
+        <target>Visi statusi</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.all_categories">
+        <source>All categories</source>
+        <target>Visas kategorijas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.filter">
+        <source>Filter</source>
+        <target>Filtrēt</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.clear">
+        <source>Clear</source>
+        <target>Notīrīt</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.delete_selected">
+        <source>Delete selected</source>
+        <target>Dzēst atlasītos</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.set_as_draft">
+        <source>Set as draft</source>
+        <target>Iestatīt kā melnrakstu</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publish">
+        <source>Publish</source>
+        <target>Publicēt</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.select_all_rows">
+        <source>Select all rows on this page</source>
+        <target>Atlasīt visas rindas šajā lapā</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.views_col">
+        <source>Views</source>
+        <target>Skatījumi</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_post_matches">
+        <source>No post matches the filter.</source>
+        <target>Filtram neatbilst neviens ieraksts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_post_yet">
+        <source>No post yet. The first one appears here once you write it.</source>
+        <target>Ierakstu vēl nav. Pirmais parādīsies šeit, tiklīdz to uzrakstīsiet.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_post_confirm">
+        <source>Remove this post?</source>
+        <target>Noņemt šo ierakstu?</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.pagination_info">
+        <source>Page %page% of %pages%, %total% posts</source>
+        <target>%page%. lapa no %pages%, ierakstu skaits: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.paren_open">
+        <source>(</source>
+        <target>(</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.untitled">
+        <source>untitled</source>
+        <target>bez virsraksta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.paren_close">
+        <source>)</source>
+        <target>)</target>
+      </trans-unit>
+
+      <!-- Edycja wpisu (post-edit.html.twig). -->
+      <trans-unit id="quince.blog.content">
+        <source>Content</source>
+        <target>Saturs</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.slug">
+        <source>Slug</source>
+        <target>Slug</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.left_empty_from_title">
+        <source>Left empty, built from the title.</source>
+        <target>Ja atstāts tukšs, tiek izveidots no virsraksta.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.left_empty_from_name">
+        <source>Left empty, built from the name.</source>
+        <target>Ja atstāts tukšs, tiek izveidots no nosaukuma.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.excerpt">
+        <source>Excerpt</source>
+        <target>Fragments</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_on_teasers">
+        <source>Shown on teasers and listing pages.</source>
+        <target>Tiek rādīts anonsos un sarakstu lapās.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.faq_card">
+        <source>FAQ</source>
+        <target>FAQ</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.add_question">
+        <source>Add question</source>
+        <target>Pievienot jautājumu</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_questions_yet">
+        <source>No questions yet.</source>
+        <target>Jautājumu vēl nav.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.question">
+        <source>Question</source>
+        <target>Jautājums</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.answer">
+        <source>Answer</source>
+        <target>Atbilde</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_as_accordion">
+        <source>Shown as an accordion under the post.</source>
+        <target>Tiek rādīts kā akordeons zem ieraksta.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.section_heading">
+        <source>Section heading</source>
+        <target>Sadaļas virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.faq_placeholder">
+        <source>Frequently Asked Questions</source>
+        <target>Biežāk uzdotie jautājumi</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo">
+        <source>SEO</source>
+        <target>SEO</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.meta_title">
+        <source>Meta title</source>
+        <target>Meta virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.meta_description">
+        <source>Meta description</source>
+        <target>Meta apraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.robots">
+        <source>Robots</source>
+        <target>Robots</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publishing">
+        <source>Publishing</source>
+        <target>Publicēšana</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.publish_date">
+        <source>Publish date</source>
+        <target>Publicēšanas datums</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_image">
+        <source>Featured image</source>
+        <target>Galvenais attēls</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_image_yet">
+        <source>No image yet</source>
+        <target>Attēla vēl nav</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.image_formats">
+        <source>JPG, PNG, WEBP or AVIF, up to 5 MB.</source>
+        <target>JPG, PNG, WEBP vai AVIF, līdz 5 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.choose_image">
+        <source>Choose an image</source>
+        <target>Izvēlēties attēlu</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.caption">
+        <source>Caption</source>
+        <target>Paraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.shown_under_photo">
+        <source>Shown under the photo</source>
+        <target>Tiek rādīts zem fotoattēla</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_category_exists">
+        <source>No category exists yet.</source>
+        <target>Vēl nav nevienas kategorijas.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_tag_exists">
+        <source>No tag exists yet.</source>
+        <target>Vēl nav neviena taga.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_products_admin">
+        <source>Featured products</source>
+        <target>Piedāvātie produkti</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.product_ids_hint">
+        <source>Product IDs, picked from the catalogue.</source>
+        <target>Produktu ID, izvēlēti no kataloga.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.product_id">
+        <source>Product ID</source>
+        <target>Produkta ID</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.lookup_product_id">
+        <source>Look up the product ID on the products list, then type it here.</source>
+        <target>Atrodiet produkta ID produktu sarakstā un ierakstiet to šeit.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.max_zero_hint">
+        <source>0 shows every product picked above, with no limit.</source>
+        <target>0 rāda visus iepriekš izvēlētos produktus bez ierobežojuma.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.maximum_shown">
+        <source>Maximum shown</source>
+        <target>Maksimālais rādāmo skaits</target>
+      </trans-unit>
+
+      <!-- Kategorie (categories.html.twig, category-edit.html.twig). -->
+      <trans-unit id="quince.blog.new_category">
+        <source>New category</source>
+        <target>Jauna kategorija</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_category_yet">
+        <source>No category yet.</source>
+        <target>Kategoriju vēl nav.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.active_col">
+        <source>Active</source>
+        <target>Aktīva</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.visible_in_shop">
+        <source>Visible in the shop</source>
+        <target>Redzama veikalā</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.parent_category">
+        <source>Parent category</source>
+        <target>Vecākkategorija</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.top_level">
+        <source>(top level)</source>
+        <target>(augstākais līmenis)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.colour_optional">
+        <source>Colour (optional)</source>
+        <target>Krāsa (nav obligāta)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_category_confirm">
+        <source>Remove this category?</source>
+        <target>Noņemt šo kategoriju?</target>
+      </trans-unit>
+
+      <!-- Tagi (tags.html.twig). -->
+      <trans-unit id="quince.blog.new_tag">
+        <source>New tag</source>
+        <target>Jauns tags</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.edit_tag">
+        <source>Edit tag</source>
+        <target>Rediģēt tagu</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_tag_yet">
+        <source>No tag yet.</source>
+        <target>Tagu vēl nav.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_tag_confirm">
+        <source>Remove this tag?</source>
+        <target>Noņemt šo tagu?</target>
+      </trans-unit>
+
+      <!-- Zajawki / miejsca osadzenia (teasers.html.twig, teaser-edit.html.twig). -->
+      <trans-unit id="quince.blog.add_placement">
+        <source>Add placement</source>
+        <target>Pievienot izvietojumu</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_placements_yet">
+        <source>No placements yet. Add one and insert its hook anywhere in the theme.</source>
+        <target>Izvietojumu vēl nav. Pievienojiet izvietojumu un ievietojiet tā āķi jebkurā motīva vietā.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.placement_hook_hint">
+        <source>Each placement below gets its own hook, no parameters. Insert it anywhere in the theme, for example as a "Module block" on the homepage.</source>
+        <target>Katrs tālāk norādītais izvietojums saņem savu āķi bez parametriem. Ievietojiet to jebkurā motīva vietā, piemēram, kā "Moduļa bloku" sākumlapā.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.key">
+        <source>Key</source>
+        <target>Atslēga</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.hook_colon">
+        <source>Hook:</source>
+        <target>Hook:</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.enabled">
+        <source>Enabled</source>
+        <target>Iespējots</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.remove_placement_confirm">
+        <source>Remove this placement?</source>
+        <target>Noņemt šo izvietojumu?</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout">
+        <source>Layout</source>
+        <target>Izkārtojums</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_featured">
+        <source>Featured post + list</source>
+        <target>Izcelts ieraksts + saraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_grid">
+        <source>Equal row of tiles</source>
+        <target>Vienāda flīžu rinda</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.layout_rail">
+        <source>Compact strip</source>
+        <target>Kompakta josla</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_layout_hint">
+        <source>The featured layout always shows four posts.</source>
+        <target>Izceltajā izkārtojumā vienmēr tiek rādīti četri ieraksti.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_filter_optional">
+        <source>Category filter (optional)</source>
+        <target>Kategoriju filtrs (nav obligāts)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.from_the_blog">
+        <source>From the blog</source>
+        <target>No bloga</target>
+      </trans-unit>
+
+      <!-- Ustawienia bloga (settings.html.twig). -->
+      <trans-unit id="quince.blog.post_page_width">
+        <source>Post page width</source>
+        <target>Ieraksta lapas platums</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.columns_intro">
+        <source>The shop is currently set to %columns% columns (Design → Appearance). Pick how many of those columns the post text and the post cover each take up.</source>
+        <target>Veikalā pašlaik iestatītas %columns% kolonnas (Dizains → Izskats). Izvēlieties, cik no šīm kolonnām aizņem ieraksta teksts un ieraksta vāka attēls.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.text_width_columns">
+        <source>Text width (columns)</source>
+        <target>Teksta platums (kolonnas)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.text_width_hint">
+        <source>Title, body text, FAQ, related posts.</source>
+        <target>Virsraksts, pamatteksts, BUJ, saistītie ieraksti.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cover_width_columns">
+        <source>Cover image width (columns)</source>
+        <target>Vāka attēla platums (kolonnas)</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cover_width_hint">
+        <source>Set it to %columns% for the full page width.</source>
+        <target>Iestatiet %columns%, lai izmantotu visu lapas platumu.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_posts">
+        <source>Related posts</source>
+        <target>Saistītie ieraksti</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_count_label">
+        <source>How many to show under the post</source>
+        <target>Cik rādīt zem ieraksta</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.related_count_hint">
+        <source>The teasers always stretch to fill the full text width, no matter the number.</source>
+        <target>Anonsi vienmēr izstiepjas visā teksta platumā neatkarīgi no to skaita.</target>
+      </trans-unit>
+
+      <!-- Komunikaty kontrolerów (PostsController, CategoriesController, TagsController, TeasersController, SettingsController). -->
+      <trans-unit id="quince.blog.flash_post_not_found">
+        <source>That post does not exist in this shop.</source>
+        <target>Šāds ieraksts šajā veikalā nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_saved">
+        <source>Post saved.</source>
+        <target>Ieraksts saglabāts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_removed">
+        <source>Post removed.</source>
+        <target>Ieraksts noņemts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_post_not_removed">
+        <source>Could not remove that post.</source>
+        <target>Šo ierakstu neizdevās noņemt.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_no_post_selected">
+        <source>No post selected.</source>
+        <target>Nav atlasīts neviens ieraksts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_posts_removed">
+        <source>%count% post(s) removed.</source>
+        <target>Noņemto ierakstu skaits: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_posts_updated">
+        <source>%count% post(s) updated.</source>
+        <target>Atjaunināto ierakstu skaits: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_not_found">
+        <source>That category does not exist in this shop.</source>
+        <target>Šāda kategorija šajā veikalā nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_saved">
+        <source>Category saved.</source>
+        <target>Kategorija saglabāta.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_removed">
+        <source>Category removed.</source>
+        <target>Kategorija noņemta.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_category_not_removed">
+        <source>Could not remove that category.</source>
+        <target>Šo kategoriju neizdevās noņemt.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_saved">
+        <source>Tag saved.</source>
+        <target>Tags saglabāts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_removed">
+        <source>Tag removed.</source>
+        <target>Tags noņemts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_tag_not_removed">
+        <source>Could not remove that tag.</source>
+        <target>Šo tagu neizdevās noņemt.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_not_found">
+        <source>That placement does not exist.</source>
+        <target>Šāds izvietojums nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_saved">
+        <source>Placement saved.</source>
+        <target>Izvietojums saglabāts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_placement_removed">
+        <source>Placement removed.</source>
+        <target>Izvietojums noņemts.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_settings_saved">
+        <source>Settings saved.</source>
+        <target>Iestatījumi saglabāti.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.module_name">
+        <source>Quince Blog</source>
+        <target>Quince Blog</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.module_description">
+        <source>Multilingual, multistore blog: posts, categories, tags, teasers to embed anywhere.</source>
+        <target>Daudzvalodu un vairāku veikalu blogs: ieraksti, kategorijas, tagi un anonsi, ko var ievietot jebkur.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.uninstall_confirm">
+        <source>Uninstall the module? All blog data will be removed.</source>
+        <target>Atinstalēt moduli? Visi bloga dati tiks noņemti.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.description">
+        <source>Description</source>
+        <target>Apraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.use_this_colour">
+        <source>Use this colour</source>
+        <target>Izmantot šo krāsu</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.category_colour_hint">
+        <source>Shown as the category badge on post teasers. Leave unchecked to use the shop brand colour.</source>
+        <target>Tiek rādīta kā kategorijas emblēma ierakstu anonsos. Atstājiet neatzīmētu, lai izmantotu veikala zīmola krāsu.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.total_posts">
+        <source>%total% posts</source>
+        <target>Ierakstu skaits: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.cancel">
+        <source>Cancel</source>
+        <target>Atcelt</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.heading">
+        <source>Heading</source>
+        <target>Virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.flash_invalid_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Nederīgs drošības marķieris, lūdzu, mēģiniet vēlreiz.</target>
+      </trans-unit>
+
+      <!-- Ustawienia: blog w wynikach wyszukiwania. -->
+      <trans-unit id="quince.blog.seo.card">
+        <source>Blog in search results</source>
+        <target>Blogs meklēšanas rezultātos</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.own_fields">
+        <source>Categories and posts have their own SEO fields, on their edit screens.</source>
+        <target>Kategorijām un ierakstiem ir savi SEO lauki to rediģēšanas ekrānos.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_title">
+        <source>Blog home page title</source>
+        <target>Bloga sākumlapas virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_title_hint">
+        <source>The page with all posts. Shown in the browser tab and in search results. Left empty: “Blog”. The RSS feed uses the same title.</source>
+        <target>Lapa ar visiem ierakstiem. Tiek rādīts pārlūka cilnē un meklēšanas rezultātos. Ja atstāts tukšs: “Blog”. RSS plūsma izmanto to pašu virsrakstu.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_description">
+        <source>Blog home page description</source>
+        <target>Bloga sākumlapas apraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.cat_title_hint">
+        <source>Left empty: the category name.</source>
+        <target>Ja atstāts tukšs: kategorijas nosaukums.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.cat_desc_hint">
+        <source>Left empty: the beginning of the description.</source>
+        <target>Ja atstāts tukšs: apraksta sākums.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.list_description_hint">
+        <source>Shown under the title in search results. Left empty: no description.</source>
+        <target>Tiek rādīts zem virsraksta meklēšanas rezultātos. Ja atstāts tukšs: bez apraksta.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.tag_title">
+        <source>Tag page title</source>
+        <target>Taga lapas virsraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.seo.tag_title_hint">
+        <source>%tag% is replaced by the tag name. Left empty: “#tag name”.</source>
+        <target>%tag% tiek aizstāts ar taga nosaukumu. Ja atstāts tukšs: “#taga nosaukums”.</target>
+      </trans-unit>
+      <!-- Tytuł strony panelu (layoutTitle) -->
+      <trans-unit id="quince.title.blog">
+        <source>Blog</source>
+        <target>Blog</target>
+      </trans-unit>
+
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.blog.tab_settings">
+        <source>Settings</source>
+        <target>Iestatījumi</target>
+      </trans-unit>
+      <!-- Zakładka modułu na pasku zakładek (BlogBaseController::tabs) -->
+      <trans-unit id="quince.blog.tab_teasers">
+        <source>Teasers</source>
+        <target>Anonsi</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

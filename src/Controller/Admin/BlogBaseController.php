@@ -47,7 +47,7 @@ abstract class BlogBaseController extends QuinceController
     protected function chrome(string $route): array
     {
         return [
-            'layoutTitle' => 'Blog',
+            'layoutTitle' => $this->trans('Blog', self::DOMAIN),
             'layoutTitleDomain' => self::DOMAIN,
             'quinceTabs' => $this->tabs(),
             'quinceTabsDomain' => self::DOMAIN,

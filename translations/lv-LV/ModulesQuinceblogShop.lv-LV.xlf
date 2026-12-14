@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuinceblogShop">
+    <body>
+
+      <!-- Okruszki: nazwa strony głównej i bloga, powtarzane w kilku kontrolerach. -->
+      <trans-unit id="quince.blog.home">
+        <source>Home</source>
+        <target>Sākums</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.blog">
+        <source>Blog</source>
+        <target>Blog</target>
+      </trans-unit>
+
+      <!-- Lista wpisów (list.tpl). -->
+      <trans-unit id="quince.blog.categories_nav">
+        <source>Blog categories</source>
+        <target>Bloga kategorijas</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.all">
+        <source>All</source>
+        <target>Visi</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_posts">
+        <source>No posts yet.</source>
+        <target>Ierakstu vēl nav.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_posts_category">
+        <source>No posts in this category yet.</source>
+        <target>Šajā kategorijā ierakstu vēl nav.</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.no_posts_tag">
+        <source>No posts with this tag yet.</source>
+        <target>Ar šo tagu ierakstu vēl nav.</target>
+      </trans-unit>
+
+      <!-- Pojedynczy wpis (post.tpl). -->
+      <trans-unit id="quince.blog.views">
+        <source>Views: %count%</source>
+        <target>Skatījumu skaits: %count%</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.featured_products">
+        <source>Featured products</source>
+        <target>Piedāvātie produkti</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.faq_default">
+        <source>Frequently Asked Questions</source>
+        <target>Biežāk uzdotie jautājumi</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.more_posts_nav">
+        <source>More posts</source>
+        <target>Citi ieraksti</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.more_from_blog">
+        <source>More from the blog</source>
+        <target>Vēl no bloga</target>
+      </trans-unit>
+      <trans-unit id="quince.blog.see_all_posts">
+        <source>See all posts</source>
+        <target>Skatīt visus ierakstus</target>
+      </trans-unit>
+
+      <!-- Strona tagu (tag.php, meta i tytuł). -->
+      <trans-unit id="quince.blog.tag_description">
+        <source>Posts tagged with %s</source>
+        <target>Ieraksti ar tagu %s</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

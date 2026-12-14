@@ -334,7 +334,12 @@
             <div class="qc-card">
                 <div class="qc-card-head"><div class="qc-card-title">{{ 'Categories'|trans }}</div></div>
                 <div class="qc-card-body">
-                    <div class="qc-empty" x-show="!categories.length" x-cloak><div class="qc-empty-text" style="padding:10px 0">{{ 'No category exists yet.'|trans }}</div></div>
+                    {# Lista kategorii przychodzi z serwera, a nie ze stanu Alpine, więc
+                       pusty stan też rozstrzyga szablon. Wcześniej x-show czytał
+                       nieistniejącą zmienną JS i rzucał błąd w konsoli. #}
+                    {% if categories is empty %}
+                        <div class="qc-empty"><div class="qc-empty-text" style="padding:10px 0">{{ 'No category exists yet.'|trans }}</div></div>
+                    {% endif %}
                     {% for cat in categories %}
                         <label style="display:flex; align-items:center; gap:8px; padding:6px 0">
                             <input type="checkbox" class="qc-checkbox" name="category_ids[]" value="{{ cat.id_category }}"
@@ -427,8 +432,10 @@
 
 <script>
 function quincePostEdit() {
-    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper, default: l.default})|json_encode|raw }};
-    const DEFAULT_LANG = (LANGUAGES.find(l => l.default) || LANGUAGES[0]).id;
+    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper, default: l.default, employee: l.employee})|json_encode|raw }};
+    // Edytor otwiera się na języku zalogowanego pracownika, potem na języku
+    // sklepu, a dopiero na końcu na pierwszym z listy.
+    const START_LANG = (LANGUAGES.find(l => l.employee) || LANGUAGES.find(l => l.default) || LANGUAGES[0]).id;
     const POST_LANG = {{ (post.lang|default({}))|json_encode|raw }};
     const PRODUCTS = {{ products|json_encode|raw }};
     const FEATURED_IMAGE_CAPTION = {{ (featuredImageCaption|default({}))|json_encode|raw }};
@@ -441,7 +448,7 @@ function quincePostEdit() {
 
     return {
         languages: LANGUAGES,
-        lang: DEFAULT_LANG,
+        lang: START_LANG,
         langOpen: false,
         seoLangOpen: false,
         slugTouched: {},
@@ -493,12 +500,12 @@ function quincePostEdit() {
 
         faqs: ({{ (post.faqs|default([]))|json_encode|raw }}).map(f => ({
             uid: 'f' + Math.random().toString(36).slice(2),
-            lang: DEFAULT_LANG, langOpen: false,
+            lang: START_LANG, langOpen: false,
             question: Object.fromEntries(LANGUAGES.map(l => [l.id, (f.lang[l.id] && f.lang[l.id].question) || ''])),
             answer: Object.fromEntries(LANGUAGES.map(l => [l.id, (f.lang[l.id] && f.lang[l.id].answer) || ''])),
         })),
         addFaq() {
-            this.faqs.push({ uid: 'f' + Math.random().toString(36).slice(2), lang: DEFAULT_LANG, langOpen: false, question: {}, answer: {} });
+            this.faqs.push({ uid: 'f' + Math.random().toString(36).slice(2), lang: START_LANG, langOpen: false, question: {}, answer: {} });
         },
         moveFaq(uid, position) {
             const from = this.faqs.findIndex(f => f.uid === uid);

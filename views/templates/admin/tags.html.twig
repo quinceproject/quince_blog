@@ -85,12 +85,14 @@
 
 <script>
 function quinceTags() {
-    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper, default: l.default})|json_encode|raw }};
-    const DEFAULT_LANG = (LANGUAGES.find(l => l.default) || LANGUAGES[0]).id;
+    const LANGUAGES = {{ languages|map(l => {id: l.id_lang, name: l.name, iso: l.iso_code|upper, default: l.default, employee: l.employee})|json_encode|raw }};
+    // Edytor otwiera się na języku zalogowanego pracownika, potem na języku
+    // sklepu, a dopiero na końcu na pierwszym z listy.
+    const START_LANG = (LANGUAGES.find(l => l.employee) || LANGUAGES.find(l => l.default) || LANGUAGES[0]).id;
 
     return {
         languages: LANGUAGES,
-        lang: DEFAULT_LANG,
+        lang: START_LANG,
         langOpen: false,
         editingId: 0,
         name: {},
@@ -98,7 +100,7 @@ function quinceTags() {
         edit(id, names) {
             this.editingId = id;
             this.name = names || {};
-            this.lang = DEFAULT_LANG;
+            this.lang = START_LANG;
             window.scrollTo({ top: 0, behavior: 'smooth' });
         },
         reset() {

@@ -616,6 +616,22 @@
         <source>%tag% is replaced by the tag name. Left empty: “#tag name”.</source>
         <target>%tag% é substituído pelo nome da etiqueta. Se ficar vazio: “#nome da etiqueta”.</target>
       </trans-unit>
+      <!-- Tytuł strony panelu (layoutTitle) -->
+      <trans-unit id="quince.title.blog">
+        <source>Blog</source>
+        <target>Blog</target>
+      </trans-unit>
+
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.blog.tab_settings">
+        <source>Settings</source>
+        <target>Definições</target>
+      </trans-unit>
+      <!-- Zakładka modułu na pasku zakładek (BlogBaseController::tabs) -->
+      <trans-unit id="quince.blog.tab_teasers">
+        <source>Teasers</source>
+        <target>Destaques</target>
+      </trans-unit>
 
     </body>
   </file>
